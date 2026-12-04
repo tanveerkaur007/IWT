@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>My Personal Profile</h1>
+
+    <!-- Introduction -->
+    <h2>About Me</h2>
+    <p>Hello! My name is Tanveer. I am a
+    Bachelor of Engineering student in Computer
+    Science and Engineering.</p>
+
+    <!-- Educational Details -->
+    <h2>Education</h2>
+    <p>I am currently pursuing my B.E. in CSE
+    from Chitkara University.</p>
+
+    <!-- Hobbies -->
+    <h2>My Hobbies</h2>
+    <p>I enjoy <b>learning new technologies</b>,
+    <i>exploring web development</i>, and
+    <u>coding</u>.</p>
+
+    <!-- Text Formatting -->
+    <h2>My Interests</h2>
+    <p>My main interest is <strong>Web Development</strong>.</p>
+    <p>I also want to learn <em>Artificial Intelligence</em>.</p>
+
+    <!-- Hyperlink -->
+    <h2>Useful Link</h2>
+    <p>Visit my university website:</p>
+    <a href="https://www.chitkara.edu.in/" target="_blank">
+        Chitkara University
+    </a>
+
+</body>
+</html>
