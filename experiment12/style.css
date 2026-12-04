@@ -1,0 +1,70 @@
+
+/* Element selector */
+body {
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Class selector */
+.profile-card {
+    background-color: white;
+    width: 60%;
+    margin: 40px auto;
+    padding: 25px;
+    border: 2px solid #345b8c;
+    border-radius: 12px;
+}
+
+/* ID selector */
+#student-name {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Element selector */
+h2 {
+    color: #345b8c;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+/* Class selector */
+.details {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Attribute selector */
+a[target="_blank"] {
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Combined selector */
+.profile-card ul li {
+    color: #555;
+    margin: 8px 0;
+}
+
+/* Another class selector */
+.highlight {
+    background-color: #fff2cc;
+    padding: 10px;
+}
+
+/* Class selector */
+.email {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Demonstrating specificity */
+p {
+    color: blue;
+}
+
+p.highlight {
+    color: red;
+}

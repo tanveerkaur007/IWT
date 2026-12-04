@@ -1,0 +1,41 @@
+
+/* External CSS */
+
+header {
+    background-color: #dce8f8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card {
+    background-color: white;
+    width: 70%;
+    margin: 25px auto;
+    padding: 20px;
+    border: 2px solid #234a80;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.card p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.card a {
+    color: #234a80;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    margin-top: 30px;
+}

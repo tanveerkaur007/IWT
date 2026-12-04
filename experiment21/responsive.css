@@ -1,0 +1,39 @@
+
+/* Tablet screens */
+@media (max-width: 768px) {
+    .event-container {
+        flex-wrap: wrap;
+    }
+
+    .event-card {
+        flex: 1 1 40%;
+    }
+
+    header {
+        padding: 18px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .event-container {
+        flex-direction: column;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

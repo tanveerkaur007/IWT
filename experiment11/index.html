@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Methods</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f2f6fc;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #234a80;
+            text-align: center;
+        }
+
+        .description {
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        #highlight {
+            color: #d35400;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to CSS Styling</h1>
+    </header>
+
+    <main>
+        <p class="description">
+            CSS is used to make webpages attractive and well-organized.
+        </p>
+
+        <!-- Inline CSS -->
+        <p style="color: green; font-size: 18px; text-align: center;">
+            This paragraph is styled using Inline CSS.
+        </p>
+
+        <section class="card">
+            <h2 id="highlight">About CSS</h2>
+
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It controls the appearance and layout of webpages.
+            </p>
+
+            <a href="https://www.w3schools.com/css/">
+                Learn More About CSS
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for IWT Practical</p>
+    </footer>
+
+</body>
+</html>

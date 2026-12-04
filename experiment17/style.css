@@ -1,0 +1,88 @@
+
+/* General styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+}
+
+/* Header */
+header {
+    background-color: #234a80;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Card container */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease;
+}
+
+/* Transform effect */
+.card:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+/* Image */
+.image {
+    font-size: 55px;
+    padding: 15px;
+    background-color: #dce8f8;
+    border-radius: 10px;
+}
+
+/* Button */
+button {
+    background-color: #234a80;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.4s, transform 0.4s;
+}
+
+/* Transition effect */
+button:hover {
+    background-color: #168044;
+    transform: translateY(-5px);
+}
+
+/* Keyframe animation */
+.animated {
+    animation: move 2s infinite alternate ease-in-out;
+}
+
+@keyframes move {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #234a80;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,81 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #234a80;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    width: 60%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Pseudo-class: hover */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Pseudo-class: focus */
+button:focus {
+    outline: 3px solid orange;
+}
+
+/* Pseudo-class: first-child */
+li:first-child {
+    color: green;
+    font-weight: bold;
+}
+
+/* Pseudo-class: nth-child */
+li:nth-child(2) {
+    color: blue;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #168044;
+    color: white;
+}
+
+/* Pseudo-element: before */
+.description::before {
+    content: "★ ";
+    color: orange;
+    font-size: 20px;
+}
+
+/* Pseudo-element: after */
+.description::after {
+    content: " ★";
+    color: orange;
+    font-size: 20px;
+}
+
+/* Pseudo-element: before on heading */
+.features h2::before {
+    content: "→ ";
+    color: #234a80;
+}
+
+/* Footer */
+footer {
+    background-color: #234a80;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
